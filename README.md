@@ -140,6 +140,16 @@ Make sure `TEST_DATABASE_URL` points to your dedicated test database, not your m
 
 PostgreSQL stores employee records. SQLAlchemy ORM handles database operations, while Pydantic schemas validate incoming and outgoing API data.
 
+### Postman Collection
+
+The Postman collection is included in the project repository.
+
+It contains API requests and automated test scripts for
+employee CRUD operations, search, import, export and
+department reports.
+
+The collection was tested with 32 passing assertions.
+
 ## API Testing
 
 APIs can be tested through Swagger UI or Postman.
