@@ -27,3 +27,7 @@ employees_export.csv
 
 # IDE settings
 .vscode/
+
+# Inventory generated CSV exports
+products_export.csv
+transactions_export.csv
