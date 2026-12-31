@@ -1,0 +1,7 @@
+
+product_code,name,category,price,quantity,supplier_id
+PRD101,Laptop,Electronics,45000,10,2
+PRD102,Mouse,Electronics,500,20,2
+PRD103,Keyboard,Electronics,1200,15,2
+PRD104,Notebook,Stationery,80,50,2
+PRD105,Office Chair,Furniture,3500,5,2
