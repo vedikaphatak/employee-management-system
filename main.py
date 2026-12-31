@@ -11,7 +11,7 @@ from fastapi import (
     File
 )
 from fastapi.responses import StreamingResponse
-
+from inventory.routes import router as inventory_router
 from pydantic import ValidationError
 from sqlalchemy import func
 from sqlalchemy.orm import Session
@@ -33,7 +33,7 @@ app = FastAPI(
     description="Employee CRUD and Search API using FastAPI and PostgreSQL",
     version="1.0.0"
 )
-
+app.include_router(inventory_router)
 
 # HOME ROUTE
 @app.get("/")

@@ -180,3 +180,12 @@ class ProductResponse(BaseModel):
     created_at: datetime
 
     model_config = ConfigDict(from_attributes=True)
+
+
+# =====================================
+# STOCK MANAGEMENT SCHEMA
+# =====================================
+
+class StockMovementRequest(BaseModel):
+    product_id: int = Field(gt=0)
+    quantity: int = Field(gt=0)
